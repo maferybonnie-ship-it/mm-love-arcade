@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADIVINA LA PALABRA | M&M LOVE ARCADE</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/adivina-palabra.css">
+</head>
+<body>
+  <main class="word-game">
+    <header>
+      <div class="tag">♡ M&M LOVE ARCADE ♡</div>
+      <h1>ADIVINA LA PALABRA</h1>
+      <p>Lee la pista y descubre la palabra ✨</p>
+    </header>
+
+    <section class="game-card">
+      <div class="stats">
+        <div>⭐ PUNTOS<strong id="score">0</strong></div>
+        <div>🎮 NIVEL<strong id="level">1</strong></div>
+        <div>💗 VIDAS<strong id="lives">❤️❤️❤️</strong></div>
+      </div>
+
+      <div class="level-label" id="category">CATEGORÍA: AMOR</div>
+
+      <div class="hint-box">
+        <span>✧ TU PISTA ✧</span>
+        <p id="hint">Cargando pista...</p>
+      </div>
+
+      <div id="answerSlots" class="answer-slots"></div>
+
+      <div class="letter-area">
+        <p>ELIGE LAS LETRAS</p>
+        <div id="letterButtons" class="letter-buttons"></div>
+      </div>
+
+      <div id="message" class="message">¡Tú puedes! 💗</div>
+
+      <div class="actions">
+        <button id="eraseButton">⌫ BORRAR</button>
+        <button id="nextButton" disabled>SIGUIENTE ✨</button>
+      </div>
+    </section>
+
+    <button class="menu-button" id="backMenu">← VOLVER AL MENÚ</button>
+  </main>
+
+  <script src="../js/adivina-palabra.js" defer></script>
+</body>
+</html>
