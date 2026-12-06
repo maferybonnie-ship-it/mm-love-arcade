@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿QUIÉN LO DIJO? | M&M LOVE ARCADE</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/quien-lo-dijo.css">
+</head>
+<body>
+  <main class="quote-game">
+    <header>
+      <div class="tag">♡ M&M LOVE ARCADE ♡</div>
+      <h1>¿QUIÉN LO DIJO?</h1>
+      <p>¿Puedes descubrir quién dijo cada frase? ✨</p>
+    </header>
+
+    <section class="game-card">
+      <div class="stats">
+        <div>⭐ PUNTOS<strong id="score">0</strong></div>
+        <div>🎀 RONDA<strong id="round">1</strong></div>
+      </div>
+
+      <div class="quote-box">
+        <span>✧ FRASE SORPRESA ✧</span>
+        <p id="quote">¡Prepárate para jugar! 💗</p>
+      </div>
+
+      <p class="question">¿QUIÉN LO DIJO?</p>
+
+      <div class="player-buttons">
+        <button id="maferButton">💗 MAFER</button>
+        <button id="matiasButton">💜 MATÍAS</button>
+      </div>
+
+      <p id="message">¡Elige tu respuesta! ✨</p>
+
+      <button id="nextButton" disabled>SIGUIENTE →</button>
+    </section>
+
+    <button class="menu-button" id="backMenu">
+      ← VOLVER AL MENÚ
+    </button>
+  </main>
+
+  <script src="../js/quien-lo-dijo.js" defer></script>
+</body>
+</html>
