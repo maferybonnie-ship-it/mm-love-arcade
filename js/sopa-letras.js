@@ -67,6 +67,8 @@ let timerInterval = null;
 const gridElement = document.getElementById("letterGrid");
 const wordList = document.getElementById("wordList");
 const message = document.getElementById("message");
+const themeTitle = document.getElementById("themeTitle");
+const themePhrase = document.getElementById("themePhrase");
 
 function normalizeWord(word) {
   return word
@@ -301,8 +303,10 @@ function newGame() {
 
   document.getElementById("timer").textContent = "00:00";
 
-  message.textContent =
-    `${currentTheme.title} — ${currentTheme.phrase} ¡Encuentra las palabras! 💗`;
+  themeTitle.textContent = currentTheme.title;
+themePhrase.textContent = currentTheme.phrase;
+
+message.textContent = "Selecciona las letras de una palabra 💗";
 
   createGrid();
   renderWords();
