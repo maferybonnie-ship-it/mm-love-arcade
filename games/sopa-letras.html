@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOPA DE LETRAS | M&M LOVE ARCADE</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/sopa-letras.css">
+</head>
+<body>
+  <main class="sopa-container">
+    <header>
+      <div class="tag">♡ M&M LOVE ARCADE ♡</div>
+      <h1>SOPA DE LETRAS</h1>
+      <p>Encuentra todas las palabras escondidas ✨</p>
+    </header>
+
+    <section class="game-card">
+      <div class="stats">
+        <div>ENCONTRADAS <strong id="found">0/8</strong></div>
+        <div>TIEMPO <strong id="timer">00:00</strong></div>
+      </div>
+
+      <div id="wordList" class="word-list"></div>
+
+      <div class="grid-wrapper">
+        <div id="letterGrid" class="letter-grid"></div>
+      </div>
+
+      <p id="message">Selecciona las letras de una palabra 💗</p>
+
+      <div class="actions">
+        <button id="clearSelection">BORRAR SELECCIÓN</button>
+        <button id="newGame">NUEVA PARTIDA</button>
+      </div>
+    </section>
+
+    <button class="menu-button" id="backMenu">← VOLVER AL MENÚ</button>
+  </main>
+
+  <script src="../js/sopa-letras.js" defer></script>
+</body>
+</html>
